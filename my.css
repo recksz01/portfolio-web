@@ -22,20 +22,36 @@ header{
     text-transform: uppercase;
     font-weight: 700;
     font-size: 1.8em;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 .navications a{
     text-decoration: none;
-    color: black;
+    color: rgb(0, 42, 158);
     font-size: 1.4em;
     font-weight: 500;
     padding-left: 30px;
     text-transform: capitalize;
+    transition: all ease 0.3s;
+    position: relative;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-.navications a:hover{
-    color: #3a6cf4;
+.navications a::after{
+    content: "";
+    position: absolute;
+    width: 0;
+    left: 27px;
+    bottom: -2px;
+    height: 2px;
+    background-color: #383857;
+    transition: ease 0.3s;
 }
+
+.navications a:hover::after{
+    width: 75%;
+}
+
 
 
 section{
@@ -113,10 +129,26 @@ section{
 }
 
 .icons a{
-    color: white;
     text-decoration: none;
-    font-size: 1.7em;
+    font-size: 1.9em;
     padding-right: 20px;
+    color:white;
+}
+
+.icons a #git{
+    color: rgb(121, 2, 190);
+}
+
+.icons a #ins{
+    color: #E1306C;
+}
+
+.icons a #lin{
+    color: blue;
+}
+
+.icons a #twi{
+    color: rgb(4, 155, 255);
 }
 
 .title{
@@ -215,4 +247,58 @@ section{
 
 .footer-tit span{
     color: #87a6fa;
+}
+
+@media (max-width:1023px){
+    header{
+        padding: 11px 20px;
+    }
+    .navications a{
+        padding-left: 10px;
+    }
+    .title{
+        font-size: 1.8em;
+    }
+    section{
+        padding: 90px 20px;
+    }
+    .main h2{
+        font-size: 1em;
+    }
+    .main h2 span{
+        font-size: 2em;
+    }
+    .main h3{
+        font-size: 1.4em;
+    }
+    .content{
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width:641px){
+    body{
+        font-size: 12px;
+    }
+    .main h2{
+        font-size: .7em;
+    }
+    .main h2 span{
+        font-size: 3em;
+
+}
+
+}
+@media (max-width:300px){
+    body{
+        font-size: 10px;
+    }
+    .main h2{
+        font-size: .5em;
+    }
+    .main h2 span{
+        font-size: 2.5em;
+
+}
 }
